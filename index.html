@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Wellness Platform</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Student Wellness & Mental Health Monitoring</h1>
+    </header>
+    <main>
+        <section id="checkin">
+            <h2>Daily Wellness Check-In</h2>
+            <form id="wellnessForm">
+                <label for="tempInput">Enter your body temperature (°C):</label>
+                <input type="number" id="tempInput" step="0.1" placeholder="e.g., 36.5" required>
+                <label for="bpSystolicInput">Blood Pressure - Systolic (mmHg):</label>
+                <input type="number" id="bpSystolicInput" min="0" placeholder="e.g., 120" required>
+                <label for="bpDiastolicInput">Blood Pressure - Diastolic (mmHg):</label>
+                <input type="number" id="bpDiastolicInput" min="0" placeholder="e.g., 80" required>
+                <label for="tabletsInput">Number of tablets consumed today:</label>
+                <input type="number" id="tabletsInput" min="0" placeholder="e.g., 2" required>
+                <label for="doctorInput">Doctor recommendation:</label>
+                <textarea id="doctorInput" rows="2" placeholder="e.g., Take rest and drink water"></textarea>
+                <label for="daysInput">How many days have you been feeling like this?</label>
+                <input type="number" id="daysInput" min="0" placeholder="e.g., 1" required>
+                <label for="restDaysInput">Number of days required to take rest (if you want to):</label>
+                <input type="number" id="restDaysInput" min="0" placeholder="e.g., 3">
+                <label for="moodInput">How are you feeling today? Describe your mood:</label>
+                <textarea id="moodInput" rows="4" placeholder="e.g., I'm feeling happy and energetic today!" required></textarea>
+                <button type="submit">Submit Check-In</button>
+            </form>
+            <div id="result"></div>
+        </section>
+        <section id="dashboard">
+            <h2>Wellness Trends Dashboard</h2>
+            <canvas id="moodChart"></canvas>
+        </section>
+        <section id="resources">
+            <h2>Wellness Resources</h2>
+            <ul>
+                <li><a href="#">Coping Strategies for Stress</a></li>
+                <li><a href="#">Mindfulness Exercises</a></li>
+                <li><a href="#">Professional Help Resources</a></li>
+                <li><a href="#">Healthy Lifestyle Tips</a></li>
+            </ul>
+        </section>
+    </main>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="script.js"></script>
+</body>
+<footer style="text-align: center; padding: 1rem; background-color: #f4f4f4; color: #333;">
+    <p>Thank you for consulting us! Take care of your wellness.</p>
+</footer>
+</html>
